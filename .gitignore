@@ -1,0 +1,18 @@
+# Environment & Secrets
+.env
+.env.*
+
+# Track the example template
+!.env.example
+
+# Virtual Environments
+.venv/
+
+# Python Cache & Tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# OS Files
+.DS_Store
